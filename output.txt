@@ -1,0 +1,31 @@
+8.3.1
+input: x=0.5, k=4, n=5, eps=1e-06
+a) x_k = 0.0156250000
+b) P_n = 4.0187757202e-08
+c) determinant = -10
+d) S_n = 412
+e) sin Taylor = 0.4794255386; math.sin = 0.4794255386; terms = 5; diff = 1.221e-11
+
+8.3.2
+input: x=0.5, k=4, n=6, eps=1e-06
+a) x_k = 0.0156250000
+b) P_n = 0.2500000000
+c) determinant = 1.3332519531
+d) S_n = -1944.0000000000; skipped undefined terms k=[1, 2]
+e) ch Taylor = 1.1276258681; math.cosh = 1.1276259652; terms = 4; diff = 9.715e-08
+
+8.3.3
+input: x=0.5, k=4, n=5, eps=1e-06, a=3.0
+a) x_k = 0.0000217014
+b) P_n = 66.6306423611
+c) determinant = 144.0000000000
+d) S_n = 87.5227596017
+e) ln(1+x) Taylor = 0.4054657568; math.log1p = 0.4054651081; terms = 15; diff = 6.487e-07
+
+8.3.4
+input: x=0.5, k=3, n=6, eps=1e-06
+a) x_k = -2.6095946235e-10
+b) P_n = 0.5833333333
+c) determinant = -812.0000000000
+d) S_n = 1058.0000000000
+e) 1/(1+x) Taylor = 0.6666660309; exact = 0.6666666667; terms = 20; diff = 6.358e-07
